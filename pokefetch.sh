@@ -2,17 +2,9 @@
 
 # Make output directory if it doesn't already exist
 mkdir -p /home/ryujin/pokefetch/output
-
-# Prepend 10 blank lines for nice formatting next to image
-echo > /home/ryujin/pokefetch/output/stats.txt
-for ((i=0; i<9; i++));
-do
-	echo >> /home/ryujin/pokefetch/output/stats.txt
-done
-
 rm "/home/ryujin/pokefetch/imgs/image.png"
 
-# Get pokemon stats and output to file
+# Get pokemon image
 python3.11 ~/pokefetch/pokefetch.py ${1:-Random} # >> output/stats.txt
 
 # Format input for image
@@ -26,8 +18,8 @@ elif [ $POKEMON == "Mr. Mime" ] ; then
 	POKEMON="Mr.Mime"
 fi
 
-# Get image and output to file
+# clear term and output image
+clear
+echo 
 catimg "/home/ryujin/pokefetch/imgs/image.png" # > output/image.txt
 
-# Print image and stats side by side
-#pr -mts output/image.txt output/stats.txt
