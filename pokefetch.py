@@ -1,9 +1,7 @@
-import pokebase as pb
 import requests
 import random
 import sys
 
-import numpy as np
 from PIL import Image
 
 ######## Get Pokemon Name ########
@@ -17,7 +15,7 @@ elif len(sys.argv) == 3:
 else:
 	poke = sys.argv[1]
 
-pkmid = random.randint(1, 1010)
+pkmid = random.randint(1, 1026)
 
 
 ######## Get Image ########

@@ -5,7 +5,7 @@ mkdir -p /home/ryujin/pokefetch/output
 rm "/home/ryujin/pokefetch/imgs/image.png"
 
 # Get pokemon image
-python3.11 ~/pokefetch/pokefetch.py ${1:-Random} # >> output/stats.txt
+python ~/pokefetch/pokefetch.py ${1:-Random} # >> output/stats.txt
 
 # Format input for image
 POKEMON=${1:-Random}     # '$@' refers to command line argument
