@@ -1,11 +1,11 @@
 #!/bin/bash
 
 # Make output directory if it doesn't already exist
-mkdir -p /home/ryujin/pokefetch/output
-rm "/home/ryujin/pokefetch/imgs/image.png"
+mkdir -p /home/ryujin/informatique/perso/pokefetch/output
+rm "/home/ryujin/informatique/perso/pokefetch/imgs/image.png"
 
 # Get pokemon image
-python ~/pokefetch/pokefetch.py ${1:-Random} # >> output/stats.txt
+python ~/informatique/perso/pokefetch/pokefetch.py ${1:-Random} # >> output/stats.txt
 
 # Format input for image
 POKEMON=${1:-Random}     # '$@' refers to command line argument
@@ -21,5 +21,5 @@ fi
 # clear term and output image
 clear
 echo 
-catimg "/home/ryujin/pokefetch/imgs/image.png" # > output/image.txt
+catimg "/home/ryujin/informatique/perso/pokefetch/imgs/image.png" # > output/image.txt
 

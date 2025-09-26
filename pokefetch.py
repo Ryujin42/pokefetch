@@ -29,11 +29,11 @@ if female == 0 and requests.get(f"{base_url}female/{pkmid}.png").status_code == 
 	image_url += "female/"
 image_bytes = requests.get(f"{base_url}{image_url}{pkmid}.png")
 
-with open(f"/home/ryujin/pokefetch/imgs/image.png", 'wb') as file:
+with open(f"/home/ryujin/informatique/perso/pokefetch/imgs/image.png", 'wb') as file:
     file.write(image_bytes.content)
 
-im = Image.open("/home/ryujin/pokefetch/imgs/image.png")
+im = Image.open("/home/ryujin/informatique/perso/pokefetch/imgs/image.png")
 im2 = im.crop(im.getbbox())
-im2.save("/home/ryujin/pokefetch/imgs/image.png")
+im2.save("/home/ryujin/informatique/perso/pokefetch/imgs/image.png")
 
 
